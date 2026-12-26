@@ -34,7 +34,7 @@
 **Backend, AI & Tools**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,py,mysql,firebase,git,github,vscode" height="48" />
+    <img src="https://skillicons.dev/icons?i=py,mysql,git,github,vscode,antigrafity,gemini" height="48" />
   </a>
 </p>
 
