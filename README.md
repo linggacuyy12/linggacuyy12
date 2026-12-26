@@ -27,7 +27,7 @@
 **Frontend & Styling**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js" />
+    <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,js" />
   </a>
 </p>
 
