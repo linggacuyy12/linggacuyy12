@@ -45,11 +45,12 @@
 </p>
 
 ---
-###  GitHub Stats
+### GitHub Stats
 <p align="center">
-   <img height="160em" src="https://vercel.app"/>
+  <img height="160em" src="https://vercel.app"/>
   <img height="160em" src="https://vercel.app"/>
 </p>
+
 
 ---
 
